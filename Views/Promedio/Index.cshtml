@@ -1,0 +1,30 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Calcular promedio</h1>
+<form method="post" asp-action="Index">
+    <table>
+
+        <tr>
+            <td> Ingrese nota 1:</td>
+            <td> <input name="n1" value="@ViewBag.n1" /></td>
+        </tr>
+        <tr>
+            <td> Ingrese nota 2:</td>
+            <td> <input name="n2" value="@ViewBag.n2" /></td>
+        </tr>
+        <tr>
+            <td> Ingrese nota 3:</td>
+            <td> <input name="n3" value="@ViewBag.n3" /></td>
+        </tr>
+        <tr>
+            <td><button>Aceptar</button></td>
+        </tr>
+    </table>
+</form>
+
+<div>
+    @ViewBag.mensaje
+</div>

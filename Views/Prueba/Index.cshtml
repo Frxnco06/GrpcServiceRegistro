@@ -1,0 +1,32 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Prueba de Grpc</h1>
+<form method="post" asp-action="Index">
+    <table>
+
+        <tr>
+            <td> Ingrese el codigo:</td>
+            <td> <input name="codigo" value="@ViewBag.codigo"/></td>
+        </tr>
+        <tr>
+            <td> Ingrese el nombre:</td>
+            <td> <input name="nombre" value="@ViewBag.nombre" /></td>
+        </tr>
+        <tr>
+            <td> Ingrese el apellido:</td>
+            <td> <input name="apellido" value="@ViewBag.apellido" /></td>
+        </tr>
+        <tr>
+            <td><button>Aceptar</button></td>
+        </tr>
+       </table>
+
+</form>
+<div>
+    @ViewBag.mensaje
+</div>
+
+

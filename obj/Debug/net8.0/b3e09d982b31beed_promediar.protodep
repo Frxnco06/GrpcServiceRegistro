@@ -1,0 +1,2 @@
+obj\Debug\net8.0/Promediar.cs \
+obj\Debug\net8.0/PromediarGrpc.cs: ../GrpcServiceRegistro/Protos/promediar.proto
